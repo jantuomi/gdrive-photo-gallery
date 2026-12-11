@@ -1,0 +1,4 @@
+# GDrive Photo Gallery
+
+Release tags use `YYYY.MM.DD.R`: start at `.0` each day and increment the single digit for new source releases.
+
